@@ -18,6 +18,7 @@ var (
 	cli itemservice.Client
 )
 
+// 负责将 HTTP 请求转为 RPC 调用
 func main() {
 	c, err := itemservice.NewClient("example.shop.item", client.WithHostPorts("0.0.0.0:8888"))
 	if err != nil {
